@@ -1,1 +1,1 @@
-Welcome to the tutorials wiki!
+Welcome to the meteor tutorials wiki!
